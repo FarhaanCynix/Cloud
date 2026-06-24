@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Computing Lab Assessment</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">CloudProject</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#todo">To-Do</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Cloud Computing Lab Assessment</h1>
+            <p>Portfolio Website • Product Showcase • To-Do App</p>
+            <a href="#portfolio" class="btn">Explore Project</a>
+        </div>
+    </section>
+
+    <section id="about" class="card-section">
+        <h2>About Our Project</h2>
+        <p>
+            This project is developed for the Cloud Computing Lab Assessment.
+            The application demonstrates a Portfolio Website, Product Showcase,
+            and To-Do App deployed on a cloud hosting platform.
+        </p>
+    </section>
+
+    <section id="team" class="card-section">
+        <h2>About Us</h2>
+        <p>
+            Farhaan, Airene, Ain, and Hanis (FAAH) are a group of Information Technology students developing
+            a cloud-hosted web application for our Cloud Computing project.
+        </p>
+    </section>
+
+    <section id="portfolio" class="card-section">
+        <h2>Our Core UPTM Development Team</h2>
+        <p class="mb-4">Hover over a profile to reveal team colors, and click "View Profile" to inspect cloud contributions.</p>
+        
+        <div class="team-container">
+            
+            <div class="member-card card-farhaan">
+                <div class="member-img-container">
+                    <img src="img/paan.png" class="team-img" alt="Farhaan">
+                    </div>
+                <h3>Farhaan</h3>
+                <span class="badge bg-info mb-3" style="font-size: 0.75rem;">Lead Developer</span>
+                <button class="btn" style="padding: 10px 24px; font-size: 0.85rem;" data-bs-toggle="modal" data-bs-target="#modalFarhaan">View Profile</button>
+            </div>
+
+            <div class="member-card card-airene">
+                <div class="member-img-container">
+                    <img src="img/airene.png" class="team-img" alt="Airene">
+                    </div>
+                <h3>Airene</h3>
+                <span class="badge mb-3" style="font-size: 0.75rem; background-color: #8b5cf6;">UI/UX Designer</span>
+                <button class="btn" style="padding: 10px 24px; font-size: 0.85rem;" data-bs-toggle="modal" data-bs-target="#modalAirene">View Profile</button>
+            </div>
+
+            <div class="member-card card-ain">
+                <div class="member-img-container">
+                    <img src="img/ain.png" class="team-img" alt="Ain">
+                    </div>
+                <h3>Ain</h3>
+                <span class="badge bg-warning text-dark mb-3" style="font-size: 0.75rem;">JS Engineer</span>
+                <button class="btn" style="padding: 10px 24px; font-size: 0.85rem;" data-bs-toggle="modal" data-bs-target="#modalAin">View Profile</button>
+            </div>
+
+            <div class="member-card card-hanis">
+                <div class="member-img-container">
+                    <img src="img/hanis.png" class="team-img" alt="Hanis">
+                    </div>
+                <h3>Hanis</h3>
+                <span class="badge bg-success mb-3" style="font-size: 0.75rem;">Cloud Specialist</span>
+                <button class="btn" style="padding: 10px 24px; font-size: 0.85rem;" data-bs-toggle="modal" data-bs-target="#modalHanis">View Profile</button>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="modal fade" id="modalFarhaan" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content glass-modal">
+                <div class="modal-header" style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                    <h5 class="modal-title text-info">Developer Profile: Farhaan</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="text-center mb-4">
+                        <div class="modal-avatar-container">
+                            <img src="img/paan.png" class="modal-img animated-avatar" alt="Farhaan">
+                        </div>
+                        <h4 class="mt-3">Muhammad Farhaan</h4>
+                        <p class="text-secondary" style="font-size: 0.9rem;">Cybersecurity & Core Frontend Specialist</p>
+                    </div>
+                    <h5>Core Project Contributions:</h5>
+                    <ul class="text-light" style="font-size: 0.9rem; padding-left: 20px; line-height: 1.8;">
+                        <li>Designed the primary viewport structural grids using Bootstrap 5.</li>
+                        <li>Configured customized glassmorphism layouts via modern standard CSS variables.</li>
+                        <li>Built standard page-routing references matching all laboratory criteria requirements.</li>
+                    </ul>
+                    <hr style="border-color: rgba(255,255,255,0.1);">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: #38bdf8;">
+                        <span>💼 Universiti Poly-Tech Malaysia</span>
+                        <span>🔗 github.com/FarhaanCynix</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalAirene" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content glass-modal">
+                <div class="modal-header" style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                    <h5 class="modal-title" style="color: #8b5cf6;">Designer Profile: Airene</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="text-center mb-4">
+                        <div class="modal-avatar-container">
+                            <img src="img/airene.png" class="modal-img animated-avatar" alt="Airene">
+                        </div>
+                        <h4 class="mt-3">Nurairene Sofea</h4>
+                        <p class="text-secondary" style="font-size: 0.9rem;">Lead Visual & UI/UX Architect</p>
+                    </div>
+                    <h5>Core Project Contributions:</h5>
+                    <ul class="text-light" style="font-size: 0.9rem; padding-left: 20px; line-height: 1.8;">
+                        <li>Established neon aesthetic styling layers and ambient glow properties.</li>
+                        <li>Balanced CSS backdrop filters for consistent glass opacity ratios.</li>
+                        <li>Managed media queries for flawless layout conversions across smartphone displays.</li>
+                    </ul>
+                    <hr style="border-color: rgba(255,255,255,0.1);">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: #8b5cf6;">
+                        <span>💼 Universiti Poly-Tech Malaysia</span>
+                        <span>🔗 figma.com/airene</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalAin" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content glass-modal">
+                <div class="modal-header" style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                    <h5 class="modal-title text-warning">Engineer Profile: Ain</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="text-center mb-4">
+                        <div class="modal-avatar-container">
+                            <img src="img/ain.png" class="modal-img animated-avatar" alt="Ain">
+                        </div>
+                        <h4 class="mt-3">Nurul Ain</h4>
+                        <p class="text-secondary" style="font-size: 0.9rem;">Vanilla JS Logic Engineer</p>
+                    </div>
+                    <h5>Core Project Contributions:</h5>
+                    <ul class="text-light" style="font-size: 0.9rem; padding-left: 20px; line-height: 1.8;">
+                        <li>Coded reactive DOM structures enabling automated task logging for the To-Do feature.</li>
+                        <li>Engineered real-time text array checking routines for rapid device inventory search.</li>
+                        <li>Resolved state persistence workflows across cross-functional interface actions.</li>
+                    </ul>
+                    <hr style="border-color: rgba(255,255,255,0.1);">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: #f59e0b;">
+                        <span>💼 Universiti Poly-Tech Malaysia</span>
+                        <span>🔗 github.com/ain</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalHanis" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content glass-modal">
+                <div class="modal-header" style="border-bottom: 1px solid rgba(255,255,255,0.08);">
+                    <h5 class="modal-title text-success">Operations Profile: Hanis</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="text-center mb-4">
+                        <div class="modal-avatar-container">
+                            <img src="img/hanis.png" class="modal-img animated-avatar" alt="Hanis">
+                        </div>
+                        <h4 class="mt-3">Hanis Syafiqah</h4>
+                        <p class="text-secondary" style="font-size: 0.9rem;">Cloud Systems & Operations Lead</p>
+                    </div>
+                    <h5>Core Project Contributions:</h5>
+                    <ul class="text-light" style="font-size: 0.9rem; padding-left: 20px; line-height: 1.8;">
+                        <li>Supervised automated server asset injection paths utilizing Netlify Cloud Edge engines.</li>
+                        <li>Configured secure TLS/SSL data transmission channels using free tier access boundaries.</li>
+                        <li>Assembled documentation matrices capturing visual steps for laboratory auditing requirements.</li>
+                    </ul>
+                    <hr style="border-color: rgba(255,255,255,0.1);">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: #10b981;">
+                        <span>💼 Universiti Poly-Tech Malaysia</span>
+                        <span>🔗 netlify.com/hanis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="products" class="card-section">
+        <h2 style="margin-bottom: 20px; font-size: 2rem;">Featured Products</h2>
+
+        <div style="display: flex; justify-content: center; margin-bottom: 30px;">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search gadgets..."
+                style="width: 100%; max-width: 500px; padding: 12px 20px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.05); color: white; outline: none;"
+            >
+        </div>
+
+        <div class="product-container" id="productGrid">
+            <div class="product-card product-item">
+                <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=500" alt="iPhone 16 Pro">
+                <h3>iPhone 16 Pro</h3>
+                <p style="color: #4ade80; font-weight: bold; padding: 0 15px;">RM 5,499</p>
+                <p style="font-size: 0.9rem; padding: 0 15px 15px 15px;">Premium Apple smartphone with advanced camera technology.</p>
+            </div>
+        
+            <div class="product-card product-item">
+                <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500" alt="Samsung Galaxy S26 Ultra">
+                <h3>Samsung Galaxy S26 Ultra</h3>
+                <p style="color: #4ade80; font-weight: bold; padding: 0 15px;">RM 4,299</p>
+                <p style="font-size: 0.9rem; padding: 0 15px 15px 15px;">Flagship Android smartphone with powerful performance.</p>
+            </div>
+
+            <div class="product-card product-item">
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500" alt="Macbook Air M4">
+                <h3>Macbook Air M4</h3>
+                <p style="color: #4ade80; font-weight: bold; padding: 0 15px;">RM 7,999</p>
+                <p style="font-size: 0.9rem; padding: 0 15px 15px 15px;">Lightweight laptop designed for productivity and creativity.</p>
+            </div>
+
+            <div class="product-card product-item">
+                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500" alt="Google Pixel 10">
+                <h3>Google Pixel 10</h3>
+                <p style="color: #4ade80; font-weight: bold; padding: 0 15px;">RM 3,899</p>
+                <p style="font-size: 0.9rem; padding: 0 15px 15px 15px;">AI-powered smartphone with exceptional photography.</p>
+            </div>
+
+            <div class="product-card product-item">
+                <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=500" alt="ASUS ROG Zephyrus">
+                <h3>ASUS ROG Zephyrus</h3>
+                <p style="color: #4ade80; font-weight: bold; padding: 0 15px;">RM 8,499</p>
+                <p style="font-size: 0.9rem; padding: 0 15px 15px 15px;">High-performance gaming laptop for enthusiasts.</p>
+            </div>
+
+            <div class="product-card product-item">
+                <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=500" alt="Lenovo ThinkPad X1 Carbon">
+                <h3>Lenovo ThinkPad X1 Carbon</h3>
+                <p style="color: #4ade80; font-weight: bold; padding: 0 15px;">RM 7,499</p>
+                <p style="font-size: 0.9rem; padding: 0 15px 15px 15px;">Professional business laptop with excellent durability.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="todo" class="card-section">
+        <h2>Advanced Project Task Manager</h2>
+        <p class="mb-4">Track development sprints, assign roles, and monitor task completion states in real-time.</p>
+        
+        <div class="d-flex gap-4 mb-4" style="font-size: 0.9rem; color: #cbd5e1;">
+            <div>📊 Total Tasks: <span id="total-count" class="fw-bold text-info">0</span></div>
+            <div>✅ Completed: <span id="completed-count" class="fw-bold text-success">0</span></div>
+        </div>
+
+        <div class="todo-input-grid mb-4" style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <input type="text" id="todo-input" placeholder="Enter task description..." style="flex: 2; min-width: 200px;">
+            
+            <select id="todo-category" style="padding: 12px 20px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.1); background: rgba(15,23,42,0.9); color: white; outline: none; cursor: pointer;">
+                <option value="Frontend">Frontend</option>
+                <option value="UI/UX Design">UI/UX Design</option>
+                <option value="JS Logic">JS Logic</option>
+                <option value="Cloud Ops">Cloud Ops</option>
+            </select>
+
+            <select id="todo-priority" style="padding: 12px 20px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.1); background: rgba(15,23,42,0.9); color: white; outline: none; cursor: pointer;">
+                <option value="Low">🟢 Low</option>
+                <option value="Medium">🟡 Medium</option>
+                <option value="High">🔴 High</option>
+            </select>
+
+            <button id="add-todo-btn" class="btn" style="padding: 12px 30px;">Add Task</button>
+        </div>
+
+        <ul id="todo-list" style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px;">
+            </ul>
+    </section>
+
+    <section id="contact" class="card-section">
+        <h2>Contact Us</h2>
+        <p>
+            We welcome any feedback, comments, or inquiries regarding our
+            Cloud Computing project. Our team is committed to continuously
+            improving the application and enhancing the user experience.
+            Thank you for taking the time to explore our project. Here is our GitHub link: 
+            <a href="https://github.com/FarhaanCynix" target="_blank" style="color: #38bdf8; text-decoration: none; font-weight: 600;">github.com/FarhaanCynix</a>
+        </p>
+    </section>
+
+    <footer>
+        &copy; 2026 TechZone Gadget Store | Cloud Computing Group Project
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/todo.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
